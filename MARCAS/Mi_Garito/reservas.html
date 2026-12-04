@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <title>El Spotvks | Comprar Entrada</title>
+
+  <style>
+    :root {
+      --bg-noche: #2a024f;
+      --bg-tarjeta: #66003d;
+      --rosa-fiesta: #fcb0d0;
+      --morado-neon: #6301b8;
+      --menta-comp: #97d37d;
+    }
+
+    body {
+      background-color: var(--bg-noche);
+      color: #f8f9fa;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .navbar-custom {
+      background-color: rgba(42, 2, 79, 0.95);
+      border-bottom: 2px solid var(--rosa-fiesta);
+    }
+
+    .card-custom {
+      background-color: var(--bg-tarjeta);
+      border: 1px solid rgba(252, 176, 208, 0.35);
+      transition: transform 0.3s ease;
+    }
+
+    .card-custom:hover {
+      transform: translateY(-6px);
+      border-color: #ffc107;
+    }
+
+    .badge-neon {
+      background-color: var(--morado-neon);
+      border: 1px solid var(--menta-comp);
+      color: #fff;
+    }
+
+    .form-control, .form-select {
+      background-color: #1c0136;
+      border: 1px solid rgba(252, 176, 208, 0.4);
+      color: #fff;
+    }
+
+    .form-control:focus, .form-select:focus {
+      background-color: #230242;
+      border-color: #ffc107;
+      color: #fff;
+      box-shadow: 0 0 0 0.25rem rgba(255, 193, 7, 0.25);
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-warning fs-4" href="index.html">
+        <i class="bi bi-vinyl-fill me-2"></i>EL SPOTVKS
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Abrir navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuNavegacion">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="garito.html">El Garito</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="carta.html">Barra y Carta</a>
+          </li>
+          <li class="nav-item">
+            <a class="btn btn-warning text-dark fw-bold ms-lg-3 px-3 active" aria-current="page" href="reservas.html">Reservar Entrada</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="container my-5 text-center">
+    <span class="badge badge-neon px-3 py-2 mb-3 fs-6">31 DE DICIEMBRE · AFORO LIMITADO</span>
+    <h1 class="display-4 fw-bold text-warning">COMPRA TU ENTRADA</h1>
+    <p class="lead opacity-75">Elige tu tarifa y rellena tus datos para recibir tu entrada en el correo.</p>
+  </header>
+
+  <main class="container mb-5">
+  
+    <section class="row g-4 mb-5">
+      
+      <div class="col-12 col-md-4">
+        <div class="card card-custom h-100 text-light shadow">
+          <div class="card-body text-center p-4 d-flex flex-column">
+            <h2 class="h4 fw-bold">Entrada Básica</h2>
+            <p class="display-5 fw-bold text-warning my-3">35 €</p>
+            <ul class="list-unstyled opacity-75 mb-4 flex-grow-1">
+              <li class="mb-2"><i class="bi bi-check-lg text-warning me-2"></i>Acceso desde las 23:00h</li>
+              <li class="mb-2"><i class="bi bi-check-lg text-warning me-2"></i>4 consumiciones incluidas</li>
+              <li class="mb-2"><i class="bi bi-check-lg text-warning me-2"></i>12 uvas, cava y cotillón</li>
+            </ul>
+            <a href="#formulario" class="btn btn-outline-warning w-100 fw-bold">Elegir Básica</a>
+          </div>
+        </div>
+      </div>
+
+  
+      <div class="col-12 col-md-4">
+        <div class="card card-custom h-100 text-light shadow border-warning border-2">
+          <div class="card-body text-center p-4 d-flex flex-column">
+            <span class="badge bg-warning text-dark mx-auto mb-2">MÁS VENDIDA</span>
+            <h2 class="h4 fw-bold text-warning">Barra Libre Total</h2>
+            <p class="display-5 fw-bold text-warning my-3">55 €</p>
+            <ul class="list-unstyled mb-4 flex-grow-1">
+              <li class="mb-2"><i class="bi bi-check-lg text-warning me-2"></i>Barra libre toda la noche</li>
+              <li class="mb-2"><i class="bi bi-check-lg text-warning me-2"></i>Primeras marcas y cócteles</li>
+              <li class="mb-2"><i class="bi bi-check-lg text-warning me-2"></i>Uvas, cotillón y recena a las 04:00h</li>
+            </ul>
+            <a href="#formulario" class="btn btn-warning text-dark w-100 fw-bold">Elegir Barra Libre</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="card card-custom h-100 text-light shadow">
+          <div class="card-body text-center p-4 d-flex flex-column">
+            <h2 class="h4 fw-bold">Reservado VIP</h2>
+            <p class="display-5 fw-bold text-warning my-3">300 €</p>
+            <ul class="list-unstyled opacity-75 mb-4 flex-grow-1">
+              <li class="mb-2"><i class="bi bi-check-lg text-warning me-2"></i>Mesa privada (hasta 5 personas)</li>
+              <li class="mb-2"><i class="bi bi-check-lg text-warning me-2"></i>2 botellas + 20 refrescos + cava</li>
+              <li class="mb-2"><i class="bi bi-check-lg text-warning me-2"></i>Acceso rápido sin cola</li>
+            </ul>
+            <a href="#formulario" class="btn btn-outline-warning w-100 fw-bold">Elegir VIP</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="formulario" class="row justify-content-center">
+      <div class="col-12 col-lg-8">
+        <div class="card card-custom p-4 p-md-5 shadow">
+          <h3 class="fw-bold text-warning mb-4 text-center">Formulario de Reserva</h3>
+
+          <div id="alertaExito" class="alert alert-success d-none" role="alert">
+            <i class="bi bi-check-circle-fill me-2"></i><strong>¡Reserva completada!</strong> Hemos enviado las entradas a tu correo electrónico.
+          </div>
+
+          <form onsubmit="event.preventDefault(); document.getElementById('alertaExito').classList.remove('d-none');">
+            <div class="mb-3">
+              <label for="nombre" class="form-label fw-semibold">Nombre y Apellidos</label>
+              <input type="text" class="form-control" id="nombre" placeholder="Ej. Laura García" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="correo" class="form-label fw-semibold">Correo electrónico</label>
+              <input type="email" class="form-control" id="correo" placeholder="laura@ejemplo.com" required>
+            </div>
+
+            <div class="row g-3 mb-3">
+              <div class="col-12 col-md-8">
+                <label for="tipoEntrada" class="form-label fw-semibold">Tipo de entrada</label>
+                <select class="form-select" id="tipoEntrada" required>
+                  <option value="" selected disabled>Selecciona una opción...</option>
+                  <option value="basica">Entrada Básica (35 €)</option>
+                  <option value="barralibre">Barra Libre Total (55 €)</option>
+                  <option value="vip">Reservado VIP - 5 personas (300 €)</option>
+                </select>
+              </div>
+              <div class="col-12 col-md-4">
+                <label for="cantidad" class="form-label fw-semibold">Cantidad</label>
+                <input type="number" class="form-control" id="cantidad" min="1" max="10" value="1" required>
+              </div>
+            </div>
+
+            <div class="form-check mb-4">
+              <input class="form-check-input" type="checkbox" id="mayorEdad" required>
+              <label class="form-check-label small" for="mayorEdad">
+                Confirmo que soy mayor de 18 años.
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-warning text-dark btn-lg w-100 fw-bold">
+              Confirmar Compra
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+ 
+  <footer class="bg-black text-light py-4 border-top border-secondary mt-5">
+    <div class="container">
+      <div class="row align-items-center text-center text-md-start">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <h5 class="text-warning fw-bold mb-1">EL SPOTVKS</h5>
+          <p class="small text-secondary mb-0">Calle de la Fiesta, 31 · Abierto de 23:00h a 06:30h</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <a href="#" class="text-warning text-decoration-none me-3"><i class="bi bi-instagram fs-5"></i></a>
+          <a href="#" class="text-warning text-decoration-none me-3"><i class="bi bi-tiktok fs-5"></i></a>
+          <a href="#" class="text-warning text-decoration-none"><i class="bi bi-geo-alt-fill fs-5"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+ 
+  <script src="https://jsdelivr.net"></script>
+</body>
+</html>
